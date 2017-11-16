@@ -51,6 +51,7 @@ MovieCategory.java
 Movie genre is the parent data of movie. Imagine this as ERA model of database where one movie genre can have M movies and one movie can have N genre (categories). You can then show two type of list:
 
 Movie as parent:
+
 Murder on the Orient Express
 * crime
 * drama
@@ -60,6 +61,7 @@ The matrix
 * sci-fi
 
 Genre (category) of movie as parent:
+
 crime
 * Murder on the Orient Express
 sci-fi
