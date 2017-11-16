@@ -16,5 +16,6 @@ _ChildViewHolder.java_ and _ParentViewHolder.java_ (ViewHolder for recycleview)
 
 _MovieAdapter.java_ (Recycleview adapter)
 - every recycleview have adapter where with adapter decides as developers which layout will have item and what is their behavior on click or other touch listeners ([Read more](https://github.com/sajcics/Expandable_rcyc/wiki/Adapter-and-ClickListener-on-every-parent-item-in-list))
+How expand and collapse is implemented read [here](https://github.com/sajcics/Expandable_rcyc/wiki/ClickListener-to-expand-and-collapse).
 
 Each of class is fully described in next pages...
