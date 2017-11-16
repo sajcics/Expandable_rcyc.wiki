@@ -62,3 +62,8 @@ Xml of row sublists (list of movies for clicked genre) is:
         android:layout_marginTop="15dp"
         android:layout_marginLeft="72dp"/>
 </LinearLayout>
+
+
+**But why we have ParentViewHolder and ChildViewHolder when they the same?**
+
+That answer is hiding in adapter logic.
