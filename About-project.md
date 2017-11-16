@@ -18,7 +18,3 @@ _MovieAdapter.java_ (Recycleview adapter)
 - every recycleview have adapter where with adapter decides as developers which layout will have item and what is their behavior on click or other touch listeners
 
 Each of class is fully described in next pages...
-
-**But why we have ParentViewHolder and ChildViewHolder when they the same?**
-
-That answer is hiding in adapter logic.
