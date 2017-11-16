@@ -63,6 +63,8 @@ Xml of row sublists (list of movies for clicked genre) is:
         android:layout_marginLeft="72dp"/>
 </LinearLayout>
 
+In the end, when adapter will be created, next picture shows which type of row viewHolder will be in recycleview list.
+![types of viewholders](https://s33.postimg.org/7ylg6x2tr/23619168_874340496054324_1215635629_n.png)
 
 **But why we have ParentViewHolder and ChildViewHolder when they the same?**
 
