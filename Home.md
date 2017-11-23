@@ -24,4 +24,4 @@ Each of the classes is fully described in next pages...
 
 
 
-@English check [LisacPisac](https://github.com/LisacPisac)
+@English check: [LisacPisac](https://github.com/LisacPisac)
