@@ -1,4 +1,4 @@
-To create recycleview first you need to know what data are you using. For this project data is already known. There are two classes of data: _MovieCategory_ and _Movie_. _MovieCategory_ represents genre of movie and _Movie_ represents one movie with his name. 
+To create a recycleView first you need to know what data you're using. For this project the data is already known. There are two classes of data: _MovieCategory_ and _Movie_. _MovieCategory_ represents the genre of movie and _Movie_ represents the name of the movie. 
 
 Movie.java
 `
@@ -48,8 +48,8 @@ MovieCategory.java
 
 
 
-### Why we have movie list in MovieCategory class ?
-Movie genre is the parent data of movie. Imagine this as ERA model of database where one movie genre can have M movies and one movie can have N genre (categories). You can then show two type of list:
+### Why do we have a movie list in MovieCategory class ?
+Movie genre is the parent data of movie. Imagine this as an ERA model of our database where one movie genre can have M movies and one movie can have N genres (categories). You can then show two types of lists:
 
 **Movie as parent:**
 
@@ -76,5 +76,7 @@ action
 * The matrix
 
 
-What type of list you'll show in recycleview depends on you, but in this project we used second type of list that is a reason why we have list of movies in MovieCategory class. In adapter, list of movies is used to add one by one in rows of recycleview data list. 
-To see the result of project, see home page.
+What type of list you'll show in recycleview depends on you, but in this project we used the second type of list, which is the reason why we have a list of movies in MovieCategory class. Inside the adapter, the list of movies is used to add rows one by one in the recycleview data list. 
+To see the result of the project, see home page.
+
+@English check: [LisacPisac](https://github.com/LisacPisac)
