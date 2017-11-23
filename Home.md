@@ -21,3 +21,5 @@ _MovieAdapter.java_ (Recycleview adapter)
 Click [here](https://github.com/sajcics/Expandable_rcyc/wiki/ClickListener-to-expand-and-collapse) to see how the expand and collapse behaviour is implemented.
 
 Each of the classes is fully described in next pages...
+
+English check [LisacPisac](https://github.com/LisacPisac)
