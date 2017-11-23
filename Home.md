@@ -22,4 +22,6 @@ Click [here](https://github.com/sajcics/Expandable_rcyc/wiki/ClickListener-to-ex
 
 Each of the classes is fully described in next pages...
 
+
+
 English check [LisacPisac](https://github.com/LisacPisac)
