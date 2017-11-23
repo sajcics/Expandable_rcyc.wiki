@@ -71,3 +71,6 @@ In the end, when adapter will be created, next picture shows which type of row v
 **But why we have ParentViewHolder and ChildViewHolder when they the same?**
 
 That answer is hiding in adapter logic. 
+
+
+@English check: [LisacPisac](https://github.com/LisacPisac)
