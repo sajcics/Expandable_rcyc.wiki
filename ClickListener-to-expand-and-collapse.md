@@ -1,6 +1,6 @@
-In previous code ([Read more](https://github.com/sajcics/Expandable_rcyc/wiki/Adapter-to-display-data-in-list)), we saw that is missing one part of code (`parent.setOnClickListener(...))`. Now, we will implement logic to expand and collapse sublist that is list of movies of clicked movie category.
+In the previous code ([Read more](https://github.com/sajcics/Expandable_rcyc/wiki/Adapter-to-display-data-in-list)), we saw that we are missing one part of our functionality (`parent.setOnClickListener(...))`. Now, we will implement the logic to expand and collapse the sublist contains a list of movies belonging to the clicked movie category.
 
-We have two new function: _addInFrontOf(int position, List<Movie> movies)_ and _removeFrom(int position, int numOfMovies)_. In section [Adapter to display list](https://github.com/sajcics/Expandable_rcyc/wiki/Adapter-to-display-data-in-list) we talked about `ArrayList<Object>` that can store data of MovieCategory data structure and Movie data structure. With first function _addInFrontOf()_ we will forward position of movie category that is stored in array _dataOfTheList_ then for every movie (that movie category contains) add in array _dataOfTheList_. Why ? Because _dataOfTheList_ represents data that will display in RecycleView list that you will see on the screen of your phone. To collapse sublist of movies of movie category, we need to remove Movie object from _dataOfTheList_.
+We have two new function: _addInFrontOf(int position, List<Movie> movies)_ and _removeFrom(int position, int numOfMovies)_. In the section [Adapter to display list](https://github.com/sajcics/Expandable_rcyc/wiki/Adapter-to-display-data-in-list) we talked about the `ArrayList<Object>` which can store the data of MovieCategory data structure and Movie data structure. With first function _addInFrontOf()_ we will forward position of movie category that is stored in array _dataOfTheList_ then for every movie (that movie category contains) add in array _dataOfTheList_. Why ? Because _dataOfTheList_ represents data that will display in RecycleView list that you will see on the screen of your phone. To collapse sublist of movies of movie category, we need to remove Movie object from _dataOfTheList_.
 
     public void addInFrontOf(int position, List<Movie> movies){
         for(int i = 0; i < movies.size(); i++)
@@ -36,3 +36,6 @@ To use this functions, we need to call them depends on parent activation (is dis
         } else {
             ((TextView) parent.findViewById(R.id.tvMovieName)).setText(((Movie) dataOfTheList.get(position)).getMovieName());
         }
+
+
+@English check: [LisacPisac](https://github.com/LisacPisac)
